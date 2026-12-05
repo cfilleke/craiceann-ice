@@ -17,7 +17,15 @@ For the initial POC, I explored a 2002-2022 Thwaites vector dataset with fractur
 
 We can see that it is important to consider the ice shelf velocity as the fractures move forward with time.
 
+---
+
 I wonder if we can use this rectangular fracture dataset to create our dual graph.  
+
+<img width="1148" height="576" alt="image" src="https://github.com/user-attachments/assets/6b599927-4d51-4688-8f10-f74796b6a3b1" />
+
+<img width="561" height="425" alt="image" src="https://github.com/user-attachments/assets/595d63c9-5cdf-4ae5-adfc-3074bb3bddf3" />
+
+Here,
 - The rectangular area would form the grid / lattice
 - The fractures would form the fracture dual-graph
 

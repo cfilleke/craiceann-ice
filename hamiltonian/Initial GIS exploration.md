@@ -6,10 +6,11 @@ I found out GIS datasets usually have the following 2 types of data formats:
 
 ---
 
+For the initial POC, I explored a 2002-2022 Thwaites vector dataset with fracture information to understand how the fractures develop over time.
 
 <img width="398" height="398" alt="image" src="https://github.com/user-attachments/assets/acd96c7a-67c3-4549-b808-464a2e128022" />
 
-For the initial POC, I explored a 2002-2022 Thwaites vector dataset with fracture information to understand how the fractures develop over time. (Banerjee, D., Alley, K., Lilien, D., Luckman, A., Muto, A., Pettit, E. C., et al. (2025) "Pinning-point shear-zone fractures in Thwaites Eastern Ice Shelf (2002 - 2022)" U.S. Antarctic Program (USAP) Data Center. doi: https://doi.org/10.15784/601903)
+(Banerjee, D., Alley, K., Lilien, D., Luckman, A., Muto, A., Pettit, E. C., et al. (2025) "Pinning-point shear-zone fractures in Thwaites Eastern Ice Shelf (2002 - 2022)" U.S. Antarctic Program (USAP) Data Center. doi: https://doi.org/10.15784/601903)
 
 
 <img width="1000" height="800" alt="thwaites_fractures_2002_2022" src="https://github.com/user-attachments/assets/4bf469c0-69b1-4f0b-9cce-af4ab0bf33ee" />

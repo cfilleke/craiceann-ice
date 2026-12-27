@@ -48,18 +48,30 @@ We can see that this feature changes based on the region.
 - The central region has brick structure with red nodes.
 - The rightmost region has parallel and isolated fractures.
 
-I suppose we can calculate this as a local feature of the dual-graph going forward.
+I suppose we can calculate this as a local feature of the dual-graph which can be used for scoring if we can understand how the degrees or nodes impact the fracture mechanics.
 
 ---
 
 Exploring ESA Antarctica Ice Velocity dataset between 2014-01-01 and 2021-12-31 (https://esa-earthcode.github.io/polar_hackathon/access-8/).
 
+**Visualizing Ice Velocity with the fracture network**
+
 https://github.com/user-attachments/assets/ec92d0b3-04fd-46f1-8d72-2d208f19b0bb
 
+We can see that:
+- The northern half of the graph has a increasing velocity in western direction over time.
+- The southern half is relatively static, likely indicating the Antarctic ocean.
+- The south-east corner has high velocity, but it is away from the fracture data and does not affect the fractures directly.
+
+**Grid transforming based on Ice velocity**
+
 https://github.com/user-attachments/assets/ee7ea7e3-7c69-4abd-bb8f-b86d88f45239
+
+The grid approximately follows the fractures.
 
 ---
 
 Exploring moving frame of reference for specific fractures
 
 <img width="1320" height="720" alt="thwaites moving frame of reference" src="https://github.com/user-attachments/assets/1e81fb6a-3cdb-474a-ae53-2bcf614551d1" />
+

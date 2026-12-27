@@ -19,15 +19,14 @@ We can see that it is important to consider the ice shelf velocity as the fractu
 
 ---
 
-I wonder if we can use this rectangular fracture dataset to create our dual graph.  
+Exploring rectangular fracture dataset to create our dual graph.  
 
-<img width="1148" height="576" alt="image" src="https://github.com/user-attachments/assets/6b599927-4d51-4688-8f10-f74796b6a3b1" />
+<img width="1042" height="474" alt="image" src="https://github.com/user-attachments/assets/65f0ee9e-c8e1-4e9d-9353-8cdc4739da12" />
 
-<img width="561" height="425" alt="image" src="https://github.com/user-attachments/assets/595d63c9-5cdf-4ae5-adfc-3074bb3bddf3" />
 
 Here,
-- The rectangular area would form the grid / lattice
-- The fractures would form the fracture dual-graph
+- The rectangular area forms the ice grid / lattice
+- The fractures form the fracture dual-graph
 
 ---
 
@@ -50,3 +49,17 @@ We can see that this feature changes based on the region.
 - The rightmost region has parallel and isolated fractures.
 
 I suppose we can calculate this as a local feature of the dual-graph going forward.
+
+---
+
+Exploring ESA Antarctica Ice Velocity dataset between 2014-01-01 and 2021-12-31 (https://esa-earthcode.github.io/polar_hackathon/access-8/).
+
+https://github.com/user-attachments/assets/ec92d0b3-04fd-46f1-8d72-2d208f19b0bb
+
+https://github.com/user-attachments/assets/ee7ea7e3-7c69-4abd-bb8f-b86d88f45239
+
+---
+
+Exploring moving frame of reference for specific fractures
+
+<img width="1320" height="720" alt="thwaites moving frame of reference" src="https://github.com/user-attachments/assets/1e81fb6a-3cdb-474a-ae53-2bcf614551d1" />
